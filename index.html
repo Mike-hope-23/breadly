@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breadly Bakery</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Δείγμα ιστοσελίδας για το Breadly Bakery στον Εύοσμο.">
+<meta property="og:title" content="Breadly Bakery · Δείγμα ιστοσελίδας">
+<meta property="og:description" content="Cinnamon rolls, vegan brownies, νηστίσιμα και φρέσκο ψωμί στον Εύοσμο.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://breadly-demo.pages.dev/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face {
+  font-family: 'Alegreya';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src:url(fonts/alegreya-greek-500-normal.woff2) format('woff2');
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;
+}
+@font-face {
+  font-family: 'Alegreya';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src:url(fonts/alegreya-latin-ext-500-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src:url(fonts/alegreya-latin-500-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src:url(fonts/alegreya-greek-800-normal.woff2) format('woff2');
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;
+}
+@font-face {
+  font-family: 'Alegreya';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src:url(fonts/alegreya-latin-ext-800-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src:url(fonts/alegreya-latin-800-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 500;
+  src:url(fonts/alegreya-greek-500-italic.woff2) format('woff2');
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;
+}
+@font-face {
+  font-family: 'Alegreya';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 500;
+  src:url(fonts/alegreya-latin-ext-500-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 500;
+  src:url(fonts/alegreya-latin-500-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src:url(fonts/alegreya-greek-700-italic.woff2) format('woff2');
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;
+}
+@font-face {
+  font-family: 'Alegreya';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src:url(fonts/alegreya-latin-ext-700-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src:url(fonts/alegreya-latin-700-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/commissioner-greek-400-normal.woff2) format('woff2');
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/commissioner-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:url(fonts/commissioner-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src:url(fonts/commissioner-greek-500-normal.woff2) format('woff2');
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src:url(fonts/commissioner-latin-ext-500-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src:url(fonts/commissioner-latin-500-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src:url(fonts/commissioner-greek-700-normal.woff2) format('woff2');
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src:url(fonts/commissioner-latin-ext-700-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Commissioner';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src:url(fonts/commissioner-latin-700-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+/* VOICE: a neighbourhood bakery told like a short film, warm and proud
+   IDEA: the night shift at the oven: embers, flour dust, dough rising as you scroll
+   PICTURE: mint-tiled oven with live embers; a scroll-driven loaf going flour → dough → rise → bake
+   COLOUR and TYPE: light mint and white (the shop's own colours), deep green ink; only bread and fire stay warm; Alegreya + Commissioner
+   LAYOUT: full-screen hero, ribbon, pinned bake story, product cards, wooden menu board, visit */
+:root{color-scheme:light;
+--bg:#ffffff;--ink:#12392e;--soft:#4b6a5f;--card:#ffffff;--line:#cfe9dd;
+--mint:#c8ecdc;--mint2:#e9f8f1;--night:#12392e;--org:#17694e;--org2:#17694e;--cream:#12392e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Commissioner,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,104px) max(5vw,18px)}
+.wrap{max-width:1180px;margin:0 auto}
+html{scroll-padding-top:70px;overflow-x:clip}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:20;color:var(--cream);transition:background .35s,box-shadow .35s}
+nav.solid{background:#ffffffee;backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;gap:14px;padding:10px max(5vw,18px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 19px Alegreya,serif}
+.brand svg{width:38px;height:28px}
+.links{display:flex;gap:2px;margin-left:auto}
+.links a{text-decoration:none;padding:0 12px;min-height:44px;display:flex;align-items:center;border-radius:10px;font-size:15px}
+.links a:hover,.links a:focus-visible{background:#ffffff99;outline:none}
+.links .callpill:hover,.links .callpill:focus-visible{background:var(--night)}
+.callpill{margin-left:6px;background:var(--org);color:#fff!important;font-weight:700;border-radius:999px!important}
+
+/* hero */
+.hero{position:relative;min-height:100svh;background:radial-gradient(60% 60% at 74% 58%,#e6f8f0 0%,var(--mint) 100%);color:var(--cream);display:grid;align-items:center;overflow:hidden;isolation:isolate}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,4vw,56px);align-items:center;padding:96px max(5vw,18px) 72px}
+.kicker{color:var(--org2);font-weight:500;margin:0 0 14px;letter-spacing:.02em}
+.hero h1{font-size:clamp(48px,8.4vw,104px);font-weight:800;line-height:.95}
+.hero h1 .w{display:inline-block;white-space:nowrap}
+.hero h1 .l{display:inline-block;opacity:0;transform:translateY(.5em) scaleY(.4);transform-origin:50% 100%;animation:rise .9s cubic-bezier(.2,1.4,.4,1) forwards}
+.hero h1 .the{display:block;font-style:italic;font-weight:500;font-size:.5em;color:var(--org2);margin:.15em 0 .05em}
+@keyframes rise{to{opacity:1;transform:none}}
+.slogan{font:italic 700 clamp(22px,2.6vw,30px) Alegreya,serif;color:var(--cream);margin:20px 0 14px;opacity:0;animation:fade 1s 1.2s forwards}
+.lead{max-width:32em;color:#355c4e;margin:0 0 28px;opacity:0;animation:fade 1s 1.4s forwards}
+.btns{display:flex;gap:12px;flex-wrap:wrap;opacity:0;animation:fade 1s 1.6s forwards}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;white-space:nowrap;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px}
+.btn.main{background:var(--org);color:#fff;box-shadow:0 8px 24px #17694e33}
+.btn.ghost{border-color:#17694e66;color:var(--cream)}
+.btn:focus-visible,.tab:focus-visible{outline:3px solid var(--org2);outline-offset:3px}
+.rating{margin-top:24px;color:#355c4e;font-size:15px;opacity:0;animation:fade 1s 1.8s forwards}
+.rating b{letter-spacing:2px;background:linear-gradient(90deg,var(--org2) 89%,#17694e40 89%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.demo{background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:13px;font-weight:500}
+.oven{position:relative;aspect-ratio:1/1;max-height:72svh;justify-self:center;width:100%}
+.oven svg{width:100%;height:100%;overflow:visible}
+.flame{transform-origin:50% 100%;animation:flick 1.6s ease-in-out infinite alternate}
+.flame.b{animation-duration:2.1s;animation-delay:-.6s}
+@keyframes flick{0%{transform:scale(1,1)}50%{transform:scale(1.06,.9)}100%{transform:scale(.95,1.1)}}
+.heat{animation:breathe 3s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.6}}
+.cue{position:absolute;z-index:2;left:50%;bottom:18px;translate:-50% 0;color:#355c4e;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.cue i{width:2px;height:28px;background:linear-gradient(var(--org2),transparent);animation:drip 1.8s infinite}
+@keyframes drip{from{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}to{transform:scaleY(0);transform-origin:bottom}}
+.tapnote{position:absolute;z-index:2;right:max(5vw,18px);bottom:44px;font-size:13px;color:#355c4e}
+
+/* ribbon */
+.ribbon{background:var(--org);color:#fff;overflow:hidden;padding:16px 0;transform:rotate(-1.2deg);margin:-14px -10px 0;position:relative;z-index:3;box-shadow:0 10px 24px #12392e22}
+.track{display:flex;width:max-content;animation:slide 32s linear infinite}
+.track span{font:italic 700 clamp(20px,2.4vw,28px) Alegreya,serif;padding:0 22px;white-space:nowrap}
+.track span::after{content:"✦";font-style:normal;margin-left:44px;opacity:.7;font-size:.7em}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* bake story */
+.story{position:relative;height:420svh;background:var(--mint);color:var(--cream)}
+.stick{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:clamp(16px,4vw,56px);padding:80px max(5vw,18px) 40px;max-width:1180px;margin:0 auto;overflow:hidden}
+.steps{position:relative;min-height:260px}
+.step{position:absolute;inset:0;opacity:0;transform:translateY(24px);transition:opacity .5s,transform .5s}
+.step.on{opacity:1;transform:none}
+.step small{color:var(--org2);font-weight:700;font-size:15px}
+.step h2{font-size:clamp(38px,5.2vw,64px);margin:10px 0 14px}
+.step p{color:#355c4e;max-width:26em;margin:0;font-size:17px}
+.dots{display:flex;gap:8px;margin-top:22px;position:absolute;bottom:-40px}
+.dots i{width:34px;height:4px;border-radius:2px;background:#ffffffaa;overflow:hidden;position:relative}
+.dots i b{position:absolute;inset:0;background:var(--org);transform-origin:left;transform:scaleX(0)}
+.loaf{position:relative;aspect-ratio:4/3.2;width:100%}
+.loaf svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+
+/* products */
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:34px}
+.sec-head h2{font-size:clamp(36px,5vw,58px)}
+.sec-head p{margin:0;color:var(--soft);max-width:30em}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;perspective:900px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;overflow:hidden;transition:transform .25s ease-out,box-shadow .25s;transform-style:preserve-3d}
+.card:hover{box-shadow:0 18px 40px #12392e1f}
+.card .ico{width:72px;height:72px;border-radius:20px;background:var(--mint);display:grid;place-items:center;margin-bottom:18px;transform:translateZ(30px)}
+.card .ico svg{width:46px;height:46px}
+.card h3{font-size:24px;margin-bottom:6px}
+.card p{margin:0;color:var(--soft)}
+.card::after{content:"";position:absolute;inset:0;background:radial-gradient(300px circle at var(--mx,50%) var(--my,0%),#c8ecdc88,transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover::after{opacity:1}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* vegan */
+.vegan{background:var(--night);color:#fff;overflow:hidden}
+.vegan .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.vegan .tag{display:inline-flex;align-items:center;gap:8px;background:var(--mint);color:var(--ink);font-weight:700;border-radius:999px;padding:6px 16px 6px 10px;font-size:15px}
+.vegan .tag svg{width:24px;height:24px}
+.vegan h2{font-size:clamp(42px,6vw,76px);margin:18px 0 14px}
+.vegan p{color:#cfe9dd;font-size:17px;max-width:28em;margin:0 0 26px}
+.vegan .btn{background:var(--mint);color:var(--ink)}
+.vegan .pic{width:100%;max-height:420px}
+/* menu board */
+.menu{background:var(--mint2);color:var(--cream)}
+.menu .sec-head p{color:#355c4e}
+.board{position:relative;border-radius:26px;padding:clamp(20px,3.4vw,44px);background:#fff;border:10px solid var(--mint);box-shadow:0 18px 40px #12392e14}
+.board::before{content:"Τιμοκατάλογος";display:block;font:italic 700 clamp(30px,4vw,44px) Alegreya,serif;color:var(--cream);text-align:center;margin-bottom:6px}
+.board .sub{text-align:center;color:var(--soft);font-size:14px;margin:0 0 22px}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
+.tab{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #17694e55;background:#fff;color:var(--cream);font:500 15px Commissioner,sans-serif;cursor:pointer;transition:background .2s}
+.tab[aria-selected=true]{background:var(--org);color:#fff;border-color:var(--org)}
+.items{list-style:none;margin:0;padding:0;columns:2;column-gap:56px}
+.items li{break-inside:avoid;display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateX(-12px);animation:slidein .45s forwards}
+@keyframes slidein{to{opacity:1;transform:none}}
+.items .n{font-weight:500;font-size:17px}
+.items .d{display:block;font-size:14px;color:var(--soft);font-weight:400}
+.items .dots2{flex:1;border-bottom:2px dotted #9fcdb9;transform:translateY(-5px)}
+.items .p{white-space:nowrap;font:800 21px Alegreya,serif;color:var(--org)}
+.note{margin:20px 0 0;font-size:13px;color:var(--soft);text-align:center}
+
+/* visit */
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,36px)}
+.panel h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:16px}
+.sign{display:inline-flex;align-items:center;gap:10px;font:italic 700 22px Alegreya,serif;margin-bottom:14px;padding:6px 16px;border-radius:12px;border:2px solid currentColor}
+.sign.yes{color:var(--org);background:var(--mint)}
+.sign.no{color:var(--soft)}
+table{width:100%;border-collapse:collapse}
+td{padding:11px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.today td{color:var(--org);font-weight:700}
+.contact p{margin:0 0 14px}
+.big{font:800 clamp(30px,4vw,40px) Alegreya,serif;text-decoration:none;color:var(--org)}
+.contact .btn.ghost{border-color:var(--line);color:var(--ink)}
+.contact .btns{opacity:1;animation:none}
+footer{background:var(--night);color:var(--mint);text-align:center;font-size:14px}
+footer b{color:#fff;font:800 22px Alegreya,serif}
+footer .band{padding-block:36px}
+
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.items{columns:1}}
+@media(max-width:700px){
+ .links a:not(.callpill){display:none}
+ .hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:84px;gap:0}
+ .oven{order:-1;max-height:38svh;margin:0 auto -6px}
+ .btns{flex-direction:column}
+ .tapnote{display:none}
+ .stick{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-content:center;padding-top:70px}
+ .loaf{order:-1;max-height:42svh;aspect-ratio:auto;height:42svh}
+ .steps{min-height:230px}.step h2{font-size:36px}.step p{font-size:16px}
+ .grid{grid-template-columns:minmax(0,1fr)}
+ .visit .wrap,.vegan .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}
+ .track{animation:none}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav" aria-label="Κύριο μενού"><div class="wrap">
+ <a class="brand" href="#top"><svg viewBox="0 0 40 30" aria-hidden="true"><ellipse cx="20" cy="15" rx="19" ry="13.5" fill="none" stroke="#17694e" stroke-width="2"/><path d="M9 18c3-7 19-7 22 0M12 18h16" fill="none" stroke="#17694e" stroke-width="2.2" stroke-linecap="round"/></svg>Breadly Bakery</a><span class="demo">Δείγμα</span>
+ <div class="links"><a href="#story">Η ζύμη μας</a><a href="#products">Προϊόντα</a><a href="#vegan">Vegan</a><a href="#menu">Τιμοκατάλογος</a><a href="#visit">Ωράριο</a><a class="callpill" href="tel:+302310759203">Κάλεσε</a></div>
+</div></nav>
+
+<header class="hero" id="top">
+ <canvas id="fx" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div>
+   <p class="kicker">Bakery &amp; pastry · Εύοσμος, Θεσσαλονίκη</p>
+   <h1 id="title" aria-label="Breadly Bakery"><span data-split>Breadly</span><span class="the" data-split>bakery</span></h1>
+   <p class="slogan">Ζεστό από τις 6 το πρωί.</p>
+   <p class="lead">Cinnamon rolls, vegan brownies, νηστίσιμα και φρέσκο ψωμί, για το πρωινό στο πόδι ή για το σπίτι. Στην Αριστοτέλους 54, ανοιχτά κάθε μέρα.</p>
+   <div class="btns">
+    <a class="btn main" href="tel:+302310759203"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>2310 759203</a>
+    <a class="btn ghost" href="#menu">Δες τον τιμοκατάλογο</a>
+   </div>
+   <p class="rating"><b>★★★★★</b> 4,5 στο Google · 255 κριτικές</p>
+  </div>
+  <div class="oven" aria-hidden="true">
+   <svg viewBox="0 0 400 400">
+    <defs>
+     <radialGradient id="g1" cx="50%" cy="85%" r="75%"><stop offset="0" stop-color="#fff0b8"/><stop offset=".35" stop-color="#ffb347"/><stop offset=".7" stop-color="#e2541c"/><stop offset="1" stop-color="#5a1a08"/></radialGradient>
+     <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffc27a" stop-opacity=".5"/><stop offset="1" stop-color="#ff9a3d" stop-opacity="0"/></radialGradient>
+     <linearGradient id="br" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#a9dcc5"/></linearGradient>
+     <linearGradient id="cr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c275"/><stop offset="1" stop-color="#b5622a"/></linearGradient>
+     <linearGradient id="wd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dba46b"/><stop offset="1" stop-color="#9c6033"/></linearGradient>
+     <ellipse id="sd" rx="1.8" ry="1" fill="#fff4dc"/>
+    </defs>
+    <circle class="heat" cx="200" cy="250" r="200" fill="url(#halo)"/>
+    <ellipse cx="200" cy="376" rx="190" ry="16" fill="#12392e33"/>
+    <path d="M30 372V200a170 160 0 0 1 340 0v172z" fill="url(#br)"/>
+    <path d="M30 200a170 160 0 0 1 340 0" fill="none" stroke="#17694e" stroke-width="5"/>
+    <g stroke="#7cc0a4" stroke-width="2" fill="none"><path d="M30 238h340M30 276h340M30 314h340M30 352h340M95 200v38M170 238v38M240 238v38M310 200v38M130 276v38M215 276v38M290 276v38M80 314v38M175 314v38M260 314v38M345 314v38"/></g>
+    <path d="M95 372V262a105 98 0 0 1 210 0v110z" fill="#12392e"/>
+    <path d="M104 372V264a96 90 0 0 1 192 0v108z" fill="url(#g1)" class="heat"/>
+    <path class="flame" d="M150 372c-6-30 12-40 6-64 22 18 26 34 20 64z" fill="#ffcf6b" opacity=".85"/>
+    <path class="flame b" d="M214 372c-8-38 16-52 8-84 28 26 34 48 24 84z" fill="#ffe19a" opacity=".9"/>
+    <path class="flame" d="M258 372c-4-22 8-30 4-48 16 14 20 26 14 48z" fill="#ffb347" opacity=".85"/>
+    <ellipse cx="160" cy="338" rx="40" ry="18" fill="url(#cr)"/><path d="M138 332q7-7 13 0M154 328q7-7 13 0M170 331q7-7 13 0" stroke="#7d3f14" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="248" cy="342" rx="34" ry="15" fill="url(#cr)"/><path d="M232 339q16-9 32 0" stroke="#7d3f14" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M40 384h220l18-14H58z" fill="#6e4122"/><rect x="8" y="364" width="290" height="24" rx="12" fill="url(#wd)"/>
+    <g fill="none" stroke="url(#cr)" stroke-width="13"><circle cx="70" cy="356" r="24"/><circle cx="138" cy="350" r="26"/><circle cx="206" cy="356" r="24"/></g>
+    <use href="#sd" x="52" y="346"/><use href="#sd" x="80" y="336"/><use href="#sd" x="90" y="364"/><use href="#sd" x="118" y="334"/><use href="#sd" x="150" y="328"/><use href="#sd" x="162" y="356"/><use href="#sd" x="188" y="346"/><use href="#sd" x="216" y="336"/><use href="#sd" x="226" y="366"/>
+   </svg>
+  </div>
+ </div>
+ <div class="cue" aria-hidden="true">κύλισε<i></i></div>
+ <div class="tapnote" aria-hidden="true">Πάτα πάνω στη σκηνή για αλεύρι</div>
+</header>
+
+<div class="ribbon" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section class="story" id="story" aria-label="Πώς φτιάχνουμε το ψωμί μας">
+ <div class="stick">
+  <div class="steps" id="steps">
+   <div class="step"><small>Βήμα 1 · 03:30</small><h2>Αλεύρι &amp; νερό</h2><p>Η μέρα ξεκινάει με αλεύρι, νερό, αλάτι και μαγιά. Απλά υλικά, σωστές αναλογίες.</p></div>
+   <div class="step"><small>Βήμα 2 · 04:00</small><h2>Ζύμωμα</h2><p>Η ζύμη δουλεύεται μέχρι να γίνει απαλή και ελαστική. Το ίδιο και για τα cinnamon rolls, τύλιγμα τύλιγμα.</p></div>
+   <div class="step"><small>Βήμα 3 · 04:30</small><h2>Φούσκωμα</h2><p>Αφήνουμε τη ζύμη να ξεκουραστεί και να φουσκώσει με τον χρόνο της. Εκεί βγαίνει η γεύση.</p></div>
+   <div class="step"><small>Βήμα 4 · 06:00</small><h2>Στο φούρνο</h2><p>Κόρα που τρίζει, ψίχα αφράτη. Στις 6 το πρωί είναι στη βιτρίνα, ζεστό, για σένα.</p></div>
+   <div class="dots" id="dots"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+  </div>
+  <div class="loaf" aria-hidden="true">
+   <svg viewBox="0 0 400 320" id="lsvg">
+    <defs>
+     <radialGradient id="lg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff9a3d" stop-opacity=".7"/><stop offset="1" stop-color="#ff9a3d" stop-opacity="0"/></radialGradient>
+     <linearGradient id="dg" x1="0" y1="0" x2="0" y2="1"><stop id="d1" offset="0" stop-color="#fbf1df"/><stop id="d2" offset="1" stop-color="#e9d6b6"/></linearGradient>
+    </defs>
+    <circle id="glow" cx="200" cy="230" r="190" fill="url(#lg)" opacity="0"/>
+    <rect x="40" y="262" width="320" height="26" rx="13" fill="#a46a3a"/><rect x="40" y="262" width="320" height="8" rx="4" fill="#c98d55"/>
+    <ellipse cx="200" cy="300" rx="170" ry="10" fill="#12392e2b"/>
+    <g id="flour"><path d="M90 264c30-70 190-70 220 0z" fill="#f7f0e3"/><path d="M150 230q50-30 100 0" stroke="#fff" stroke-width="4" fill="none" opacity=".7"/><circle cx="200" cy="222" r="22" fill="#d6ecf5" opacity=".55"/><circle cx="194" cy="218" r="7" fill="#fff" opacity=".7"/></g>
+    <g id="dough" opacity="0">
+     <ellipse cx="0" cy="-55" rx="130" ry="55" fill="url(#dg)"/>
+     <path d="M-80-70q40-22 80 0" stroke="#fff" stroke-opacity=".45" stroke-width="7" fill="none" stroke-linecap="round"/>
+     <g id="cuts" opacity="0" stroke-width="6" stroke-linecap="round" fill="none"><path id="c1" d="M-70-78q18-22 36 0"/><path id="c2" d="M-18-84q18-22 36 0"/><path id="c3" d="M34-78q18-22 36 0"/></g>
+     <g id="seeds" opacity="0" fill="#fff4dc"><ellipse cx="-96" cy="-62" rx="3" ry="1.6"/><ellipse cx="-60" cy="-96" rx="3" ry="1.6"/><ellipse cx="-30" cy="-60" rx="3" ry="1.6"/><ellipse cx="4" cy="-104" rx="3" ry="1.6"/><ellipse cx="28" cy="-56" rx="3" ry="1.6"/><ellipse cx="60" cy="-98" rx="3" ry="1.6"/><ellipse cx="96" cy="-66" rx="3" ry="1.6"/><ellipse cx="-4" cy="-30" rx="3" ry="1.6"/><ellipse cx="80" cy="-32" rx="3" ry="1.6"/><ellipse cx="-78" cy="-30" rx="3" ry="1.6"/></g>
+    </g>
+    <g id="steam" opacity="0" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round"><path d="M150 120q-16-20 0-40t0-40"/><path d="M200 100q-16-20 0-40t0-40"/><path d="M250 120q-16-20 0-40t0-40"/></g>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="products"><div class="wrap">
+ <div class="sec-head rv"><h2>Από το φούρνο μας</h2><p>Ό,τι βλέπεις στη βιτρίνα το φτιάχνουμε εμείς, κάθε μέρα από τα χαράματα.</p></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="vegan band" id="vegan"><div class="wrap">
+ <div class="rv">
+  <span class="tag"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 30C6 14 18 8 33 8c0 16-8 26-22 23z" fill="#17694e"/><path d="M7 34Q14 20 26 15" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>Vegan</span>
+  <h2>Τα brownies που δεν θα πιστέψεις ότι είναι vegan</h2>
+  <p>Έντονη σοκολάτα, χωρίς γάλα, βούτυρο ή αυγά. Πάρε ένα για τον δρόμο, δύσκολα φτάνει μέχρι το σπίτι.</p>
+  <a class="btn" href="tel:+302310759203">Κράτησέ μου μερικά</a>
+ </div>
+ <svg class="pic rv" viewBox="0 0 440 340" aria-hidden="true">
+  <ellipse cx="220" cy="292" rx="196" ry="30" fill="#0b271f"/><ellipse cx="220" cy="280" rx="196" ry="34" fill="#fff"/><ellipse cx="220" cy="276" rx="160" ry="24" fill="#e0f3ea"/>
+  <g id="bw"><path d="M60 218l90-38 90 38-90 38z" fill="#8a5231"/><path d="M60 218v34l90 38v-34z" fill="#4a2614"/><path d="M240 218v34l-90 38v-34z" fill="#633720"/><path d="M98 216l26-9 18 8M160 198l20 12 24 1M134 236l22-6 18 6" stroke="#c99468" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><g fill="#34180b"><ellipse cx="120" cy="226" rx="8" ry="4"/><ellipse cx="176" cy="226" rx="8" ry="4"/><ellipse cx="148" cy="192" rx="7" ry="3.5"/></g></g>
+  <use href="#bw" x="138" y="4"/><use href="#bw" x="68" y="-64"/>
+  <path d="M236 92c-2-32 20-46 52-46 0 32-16 52-42 47z" fill="#7fd0ac"/><path d="M234 104q12-30 38-44" stroke="#12392e" stroke-width="3" fill="none" stroke-linecap="round"/>
+ </svg>
+</div></section>
+
+<section class="menu band" id="menu"><div class="wrap">
+ <div class="sec-head rv"><h2>Δες πριν έρθεις</h2><p>Ή πάρε τηλέφωνο να σου κρατήσουμε ό,τι θέλεις.</p></div>
+ <div class="board rv">
+  <p class="sub">Φρέσκα, κάθε μέρα</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <ul class="items" id="items" role="tabpanel"></ul>
+  <p class="note">Δείγμα σχεδίου: τα προϊόντα, οι τιμές και τα κείμενα είναι ενδεικτικά.</p>
+ </div>
+</div></section>
+
+<section class="visit band" id="visit"><div class="wrap">
+ <div class="panel rv"><span class="sign" id="sign"></span><h2>Ωράριο</h2><table id="hours"></table></div>
+ <div class="panel contact rv">
+  <h2>Έλα από το φούρνο</h2>
+  <p>Αριστοτέλους 54, Εύοσμος 562 24</p>
+  <p><a class="big" href="tel:+302310759203">2310 759203</a></p>
+  <p style="color:var(--soft)">Για ποσότητες, κεράσματα και γιορτές, πάρε μας από νωρίς και θα σου τα ετοιμάσουμε.</p>
+  <div class="btns">
+   <a class="btn main" href="tel:+302310759203">Κάλεσε τώρα</a>
+   <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Breadly+Bakery+Aristotelous+54+Evosmos">Οδηγίες στο Google Maps</a>
+  </div>
+ </div>
+</div></section>
+
+<footer><div class="band"><b>Breadly Bakery</b><br>Bakery &amp; pastry · Αριστοτέλους 54, Εύοσμος</div></footer>
+
+<script>
+{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)), seg=(p,a,b)=>clamp((p-a)/(b-a)), lerp=(a,b,t)=>a+(b-a)*t;
+
+/* title letters rise like dough */
+let k=0;
+document.querySelectorAll('[data-split]').forEach(el=>{
+ el.setAttribute('aria-hidden','true');
+ el.innerHTML=el.textContent.split(' ').map(w=>'<span class="w">'+[...w].map(c=>`<span class="l" style="animation-delay:${(k++)*55+150}ms">${c}</span>`).join('')+'</span>').join(' ');
+});
+
+/* nav */
+const nav=document.getElementById('nav');
+const onNav=()=>nav.classList.toggle('solid',scrollY>40);
+
+/* ribbon */
+const R=['Cinnamon rolls','Vegan brownies','Νηστίσιμα','Κρουασάν βουτύρου','Τυρόπιτα','Κουλούρι Θεσσαλονίκης','Προζυμένιο','Σάντουιτς πρωινού','Μπουγάτσα','Φρέντο εσπρέσο'];
+document.getElementById('track').innerHTML=[...R,...R].map(t=>`<span>${t}</span>`).join('');
+
+/* embers + flour dust */
+const cv=document.getElementById('fx'),cx=cv.getContext('2d'),hero=document.querySelector('.hero');
+let W=0,H=0,dpr=1,parts=[],heroOn=true;
+const size=()=>{dpr=Math.min(2,devicePixelRatio||1);W=hero.clientWidth;H=hero.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)};
+const ovenEl=document.querySelector('.oven');const ob=()=>{const o=ovenEl.getBoundingClientRect(),h=hero.getBoundingClientRect();return{x:o.left-h.left+o.width*.5,y:o.top-h.top+o.height*.78,w:o.width}};let OB={x:0,y:0,w:0};const ovenX=()=>OB.x, ovenY=()=>OB.y;
+const ember=()=>({x:ovenX()+(Math.random()-.5)*OB.w*.4,y:ovenY()+Math.random()*20,vx:(Math.random()-.5)*.4,vy:-(.6+Math.random()*1.4),r:1+Math.random()*2.2,life:1,decay:.004+Math.random()*.006,kind:'e'});
+const dust=()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.15,vy:-.05-Math.random()*.15,r:.6+Math.random()*1.6,life:Math.random(),decay:-.002,kind:'d'});
+const puff=(x,y)=>{parts=parts.filter(p=>p.kind!=='f');for(let i=0;i<14;i++){const a=Math.random()*6.28,s=.3+Math.random()*1.1;parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-.3,r:1+Math.random()*1.8,life:.8,decay:.014+Math.random()*.01,kind:'f'})}};
+hero.addEventListener('pointerdown',e=>{if(e.target.closest('a,button'))return;const b=hero.getBoundingClientRect();puff(e.clientX-b.left,e.clientY-b.top)});
+const tick=()=>{
+ if(heroOn){
+  cx.clearRect(0,0,W,H);
+  if(parts.filter(p=>p.kind==='e').length<(W<700?40:70))parts.push(ember());
+  if(parts.filter(p=>p.kind==='d').length<(W<700?30:60))parts.push(dust());
+  for(const p of parts){
+   p.x+=p.vx;p.y+=p.vy;
+   if(p.kind==='e'){p.vx+=(Math.random()-.5)*.08;p.life-=p.decay;const a=clamp(p.life);cx.fillStyle=`rgba(240,${120+Math.floor(50*a)},40,${a*.9})`;cx.shadowBlur=0}
+   else if(p.kind==='f'){p.vx*=.96;p.vy=p.vy*.96+.012;p.life-=p.decay;cx.fillStyle=`rgba(255,255,255,${clamp(p.life)*.9})`;cx.shadowBlur=0}
+   else{p.life=clamp(p.life+.004);cx.fillStyle=`rgba(255,255,255,${.7*p.life})`;cx.shadowBlur=0;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}}
+   cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill();
+  }
+  cx.shadowBlur=0;
+  parts=parts.filter(p=>p.kind==='d'||(p.life>0&&p.y>-10));
+ }
+ if(!RM)requestAnimationFrame(tick);
+};
+size();OB=ob();addEventListener('resize',()=>{size();OB=ob()});
+new IntersectionObserver(([e])=>heroOn=e.isIntersecting).observe(hero);
+if(!RM)requestAnimationFrame(tick);
+
+/* bake story driven by scroll */
+const story=document.getElementById('story'),steps=[...document.querySelectorAll('.step')],bars=[...document.querySelectorAll('#dots b')];
+const $=id=>document.getElementById(id);
+const mix=(a,b,t)=>{const h=s=>[1,3,5].map(i=>parseInt(s.slice(i,i+2),16));const A=h(a),B=h(b);return'#'+A.map((v,i)=>Math.round(lerp(v,B[i],t)).toString(16).padStart(2,'0')).join('')};
+let last=-1;
+const bake=()=>{
+ const r=story.getBoundingClientRect(),p=clamp(-r.top/(r.height-innerHeight));
+ if(Math.abs(p-last)<.001)return;last=p;
+ const idx=Math.min(3,Math.floor(p*4));
+ steps.forEach((s,i)=>s.classList.toggle('on',i===idx));
+ bars.forEach((b,i)=>b.style.transform=`scaleX(${seg(p,i/4,(i+1)/4)})`);
+ $('flour').style.opacity=1-seg(p,.16,.3);
+ $('dough').setAttribute('opacity',seg(p,.2,.32));
+ const sx=lerp(.5,1,seg(p,.22,.5)),sy=lerp(.42,1.05,seg(p,.45,.7));
+ $('dough').setAttribute('transform',`translate(200 262) scale(${sx} ${sy})`);
+ const t=seg(p,.72,.92);
+ $('d1').setAttribute('stop-color',mix('#fbf1df','#f0aa55',t));
+ $('d2').setAttribute('stop-color',mix('#e9d6b6','#9c4f1c',t));
+ $('cuts').setAttribute('opacity',seg(p,.6,.72));
+ $('cuts').setAttribute('stroke',mix('#d9c3a0','#6e3412',t));
+ $('seeds').setAttribute('opacity',seg(p,.82,.94));
+ $('steam').setAttribute('opacity',seg(p,.9,1)*.7);
+ $('glow').setAttribute('opacity',seg(p,.68,.9)*.6);
+};
+
+/* products with tilt */
+const I={
+ roll:'<svg viewBox="0 0 40 40"><circle cx="20" cy="21" r="14" fill="#e8a560"/><path d="M20 21m-3 0a3 3 0 1 1 6 0a6 6 0 1 1-12 0a9 9 0 1 1 18 0" fill="none" stroke="#8a4515" stroke-width="2.2" stroke-linecap="round"/><path d="M9 15q5-4 10-1t11-1" stroke="#fff6e8" stroke-width="3" fill="none" stroke-linecap="round"/></svg>',
+ croissant:'<svg viewBox="0 0 40 40"><path d="M4 26q6-14 16-14t16 14q-4 2-8-2q-2 4-8 4t-8-4q-4 4-8 2z" fill="#e8a560"/><path d="M14 16l3 10M20 14v12M26 16l-3 10" stroke="#9c5420" stroke-width="1.8"/></svg>',
+ bread:'<svg viewBox="0 0 40 40"><ellipse cx="20" cy="24" rx="16" ry="9" fill="#e8782a"/><path d="M10 22q3-4 6 0M17 20q3-4 6 0M24 22q3-4 6 0" stroke="#7a3d14" stroke-width="2" fill="none" stroke-linecap="round"/></svg>',
+ bougatsa:'<svg viewBox="0 0 40 40"><rect x="5" y="12" width="30" height="18" rx="4" fill="#f4c27a"/><path d="M8 18h24M8 23h24" stroke="#d9963f" stroke-width="1.6"/><circle cx="14" cy="15" r="1" fill="#fff"/><circle cx="24" cy="26" r="1" fill="#fff"/><circle cx="29" cy="16" r="1" fill="#fff"/></svg>',
+ pie:'<svg viewBox="0 0 40 40"><path d="M5 26 20 10l15 16z" fill="#f6a85c"/><path d="M5 26h30v4H5z" fill="#b8692c"/><path d="M12 22l4-4M18 22l4-4M24 22l3-3" stroke="#fff4dc" stroke-width="1.6"/></svg>',
+ cookie:'<svg viewBox="0 0 40 40"><path d="M8 24c0-8 6-12 12-12s12 4 12 12" fill="none" stroke="#e8782a" stroke-width="6" stroke-linecap="round"/><circle cx="12" cy="31" r="5" fill="#f6a85c"/><circle cx="26" cy="31" r="5" fill="#f6a85c"/></svg>',
+ koulouri:'<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="11" fill="none" stroke="#e8782a" stroke-width="7"/><g fill="#fff4dc"><circle cx="13" cy="15" r="1"/><circle cx="22" cy="10" r="1"/><circle cx="29" cy="19" r="1"/><circle cx="24" cy="29" r="1"/><circle cx="13" cy="26" r="1"/></g></svg>',
+ brownie:'<svg viewBox="0 0 40 40"><path d="M6 17l14-7 14 7-14 7z" fill="#7a4526"/><path d="M6 17v9l14 7v-9z" fill="#4a2614"/><path d="M34 17v9l-14 7v-9z" fill="#5d321b"/><path d="M14 16l4 1M21 13l3 2M20 19l4-1" stroke="#c48a5c" stroke-width="1.6" stroke-linecap="round"/></svg>',
+ leaf:'<svg viewBox="0 0 40 40"><path d="M8 30C6 14 18 8 33 8c0 16-8 26-22 23z" fill="#3f9c74"/><path d="M7 34Q14 20 26 15" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>',
+ cake:'<svg viewBox="0 0 40 40"><path d="M6 20 30 10q4 4 4 10z" fill="#fff"/><path d="M6 20h28v12H6z" fill="#e8a560"/><path d="M6 25h28" stroke="#fff" stroke-width="3"/><circle cx="28" cy="10" r="3.4" fill="#c8443a"/></svg>',
+ coffee:'<svg viewBox="0 0 40 40"><path d="M11 12h18l-2 22H13z" fill="#5a3720"/><path d="M10 10h20v4H10z" fill="#e8782a"/><path d="M14 20h12" stroke="#f6a85c" stroke-width="2"/><path d="M17 8q-2-3 0-6M23 8q-2-3 0-6" stroke="#c9a27a" stroke-width="1.5" fill="none"/></svg>'
+};
+const P=[['roll','Cinnamon rolls','Η σπεσιαλιτέ μας: γέμιση κανέλας και κρέμα από πάνω.'],['leaf','Νηστίσιμα','Ποικιλία για όσους νηστεύουν, όλη την περίοδο.'],['croissant','Κρουασάν & σφολιάτες','Βουτύρου, σοκολάτας, και αλμυρά για το πρωινό.'],['pie','Πίτες','Τυρόπιτες, σπανακόπιτες, μπουγάτσα. Ζεστές από τις 6.'],['koulouri','Πρωινό στο χέρι','Κουλούρια, σάντουιτς και τοστ για το σχολείο ή τη δουλειά.'],['bread','Ψωμιά','Χωριάτικο, ολικής, προζυμένιο, κάθε μέρα φρέσκο.'],['cake','Γλυκά χωρίς ζάχαρη','Για να μη λείπει σε κανέναν το γλυκό του.'],['coffee','Καφές','Φρέντο, ελληνικός, φραπέ. Γρήγορα, για να μην αργήσεις.']];
+document.getElementById('grid').innerHTML=P.map(([i,t,d],n)=>`<div class="card rv" style="transition-delay:${n%4*90}ms"><div class="ico">${I[i]}</div><h3>${t}</h3><p>${d}</p></div>`).join('');
+if(matchMedia('(pointer:fine)').matches&&!RM){
+ document.querySelectorAll('.card').forEach(c=>{
+  c.addEventListener('pointermove',e=>{const b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.height;c.style.transform=`rotateX(${(.5-y)*10}deg) rotateY(${(x-.5)*12}deg)`;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%')});
+  c.addEventListener('pointerleave',()=>c.style.transform='');
+ });
+}
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* menu board */
+const M={
+ 'Αρτοποιία':[['Χωριάτικο ψωμί','800 γρ.','1,40'],['Ψωμί ολικής άλεσης','500 γρ.','1,50'],['Προζυμένιο','700 γρ.','2,80'],['Κουλούρι Θεσσαλονίκης','','0,60'],['Κριτσίνια σουσαμιού','250 γρ.','2,20'],['Σάντουιτς πρωινού','γαλοπούλα-τυρί','2,80']],
+ 'Πίτες':[['Μπουγάτσα κρέμα','μερίδα','2,80'],['Μπουγάτσα τυρί','μερίδα','2,80'],['Τυρόπιτα χωριάτικη','κομμάτι','2,20'],['Σπανακόπιτα','κομμάτι','2,30'],['Πιτάκια ανάμεικτα','το κιλό','14,00'],['Λουκανικόπιτα','','2,00']],
+ 'Γλυκά':[['Cinnamon roll','με κρέμα','2,50'],['Vegan brownie','κομμάτι','3,00'],['Κρουασάν βουτύρου','','1,60'],['Κρουασάν σοκολάτα','','1,80'],['Κουλουράκια βανίλια','το κιλό','9,00'],['Τούρτα','το κιλό','18,00']],
+ 'Καφές':[['Φρέντο εσπρέσο','','2,00'],['Φρέντο καπουτσίνο','','2,30'],['Ελληνικός','μονός','1,50'],['Φραπέ','','1,80'],['Σοκολάτα','ζεστή ή κρύα','2,50'],['Φυσικός χυμός πορτοκάλι','','3,00']]
+};
+const tabs=document.getElementById('tabs'),items=document.getElementById('items'),keys=Object.keys(M);
+tabs.innerHTML=keys.map((k,i)=>`<button class="tab" role="tab" id="t${i}" aria-selected="${!i}">${k}</button>`).join('');
+const show=i=>{
+ [...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+ items.setAttribute('aria-labelledby','t'+i);
+ items.innerHTML=M[keys[i]].map(([n,d,p],j)=>`<li style="animation-delay:${j*60}ms"><span class="n">${n}${d?`<span class="d">${d}</span>`:''}</span><span class="dots2"></span><span class="p">€${p}</span></li>`).join('');
+};
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)show([...tabs.children].indexOf(b))});
+tabs.addEventListener('keydown',e=>{const c=[...tabs.children].findIndex(b=>b.getAttribute('aria-selected')==='true');let n=null;if(e.key==='ArrowRight')n=(c+1)%keys.length;if(e.key==='ArrowLeft')n=(c+keys.length-1)%keys.length;if(n!==null){show(n);tabs.children[n].focus();e.preventDefault()}});
+show(0);
+
+/* hours + neon sign */
+const Hs=[['Δευτέρα','06:00 – 21:00'],['Τρίτη','06:00 – 21:00'],['Τετάρτη','06:00 – 21:00'],['Πέμπτη','06:00 – 21:00'],['Παρασκευή','06:00 – 21:00'],['Σάββατο','06:00 – 21:00'],['Κυριακή','08:00 – 21:00']];
+const now=new Date(),d=(now.getDay()+6)%7,h=now.getHours()+now.getMinutes()/60,open=h>=(d===6?8:6)&&h<21;
+document.getElementById('hours').innerHTML=Hs.map(([a,b],i)=>`<tr class="${i===d?'today':''}"><td>${a}</td><td>${b}</td></tr>`).join('');
+const sg=document.getElementById('sign');sg.className='sign '+(open?'yes':'no');sg.textContent=open?'Ανοιχτά τώρα':'Κλειστά τώρα';
+
+const onScroll=()=>{onNav();bake()};
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',()=>{last=-1;bake()});
+onScroll();
+}
+</script>
+</body>
+</html>
